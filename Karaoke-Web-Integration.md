@@ -5,3 +5,10 @@
 
 2. Modify your `fullscreen-player.??????????.js`
 
+***
+
+The main DOM manipulations to the karaoke website occur here:
+
+https://github.com/kcpr-swrm/spectrogram/blob/main/src/karaokeWebIntegration.js#L90
+
+Currently, they are applied automatically.
