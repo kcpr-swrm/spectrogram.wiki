@@ -35,3 +35,9 @@ The main DOM manipulations to the karaoke website occur here:
 https://github.com/kcpr-swrm/spectrogram/blob/main/src/karaokeWebIntegration.js#L90
 
 Currently, they are applied automatically.
+
+Here's a few config options to try:
+
+https://github.com/kcpr-swrm/spectrogram/blob/main/src/spectrogramRenderer.js#L66
+
+The current default settings are quite conservative and work fine even on older devices.
