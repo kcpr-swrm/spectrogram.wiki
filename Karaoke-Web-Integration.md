@@ -11,6 +11,23 @@ Building the project requires node.js / npm.
 
 2. Modify your `fullscreen-player.??????????.js` (gist)
 
+* the first revision fixes `resize` event persisting after visualizer / fullscreen mode destruction
+
+  it was producing some errors for me before that
+* second revision fixes visualizer and audio effects no longer working
+
+  after switching from radio to regular songs, or vice versa
+
+both of those changes are not directly related to the spectrogram
+
+* revision 3 is the integration plus a few changes / improvements I wanted
+
+* revision 4 allows visualizer to start on 4-core devices
+
+  one device I'm using for testing is a 10 year old laptop without a dedicated GPU
+
+  and it mostly handles it just fine
+
 ***
 
 The main DOM manipulations to the karaoke website occur here:
