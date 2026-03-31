@@ -1,9 +1,9 @@
 
 Building the project requires node.js / npm.
 
-git clone
-npm install
-npm run prod
+* git clone
+* npm install
+* npm run prod
 
 1. Upload `spectrogram.js` from the `dist` folder and add it to the `index.html` page
 
